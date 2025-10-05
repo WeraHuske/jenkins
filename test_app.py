@@ -1,5 +1,5 @@
 import unittest
-from app.py import hello
+from app import hello  # Ubah dari 'from app.py' menjadi 'from app'
 
 class TestApp(unittest.TestCase):
     def test_hello(self):
